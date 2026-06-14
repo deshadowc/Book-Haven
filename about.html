@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Haven Bookstore | About Us</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-wrap">
+      <div class="brand">
+        <img src="assets/Client3_Notebook.png" alt="Book Haven Bookstore logo">
+        <div class="brand-text">
+          <h1>About Us</h1>
+          <p>Learn about the bookstore and get in touch.</p>
+        </div>
+      </div>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="staff-picks.html">Staff Picks</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <section class="about-layout">
+      <div>
+        <article class="card">
+          <h2 class="section-title">About Book Haven Bookstore</h2>
+          <p>Book Haven Bookstore serves a broad audience of avid readers, students, and individuals searching for high-quality reading materials and office essentials. The website theme celebrates the written word, creates an inviting digital space that encourages literary discovery, and supports intellectual growth.</p>
+        </article>
+
+        <article class="card" style="margin-top:18px;">
+          <h2 class="section-title">Business Hours</h2>
+          <table class="simple-table">
+            <tr><th>Day</th><th>Hours</th></tr>
+            <tr><td>Monday - Friday</td><td>9:00 a.m. - 8:00 p.m.</td></tr>
+            <tr><td>Saturday</td><td>10:00 a.m. - 6:00 p.m.</td></tr>
+            <tr><td>Sunday</td><td>11:00 a.m. - 5:00 p.m.</td></tr>
+          </table>
+        </article>
+      </div>
+
+      <div class="form-card">
+        <h2 class="section-title">Contact Us</h2>
+        <form id="contact-form">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="phone">Phone Number:</label>
+          <input type="tel" id="phone" name="phone">
+
+          <label for="feedback">Feedback/Custom Order Information:</label>
+          <textarea id="feedback" name="feedback" rows="6" required></textarea>
+
+          <div class="checkbox-row">
+            <input type="checkbox" id="custom-order" name="custom-order">
+            <label for="custom-order" style="margin:0;">Custom Order</label>
+          </div>
+
+          <div class="btn-row">
+            <button class="btn" type="submit">Submit</button>
+            <button class="btn btn-secondary" type="reset">Clear Form</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-wrap">
+      <form class="subscribe-form" aria-label="Newsletter Subscription Form">
+        <label class="sr-only" for="about-subscribe-email">Subscribe to our newsletter</label>
+        <input type="email" id="about-subscribe-email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="staff-picks.html">Staff Picks</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

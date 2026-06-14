@@ -1,0 +1,36 @@
+{
+  "spotlights": [
+    {
+      "name": "Local Reader Spotlight",
+      "quote": "Book Haven is one of my favorite places to find a new weekend read and a thoughtful gift."
+    },
+    {
+      "name": "Student Spotlight",
+      "quote": "The bookstore's mix of journals, magazines, and study supplies makes it easy to find what I need."
+    },
+    {
+      "name": "Book Club Spotlight",
+      "quote": "The staff picks page gives our group new ideas every month and helps us discover titles we might miss."
+    }
+  ],
+  "involvement": [
+    {
+      "title": "Community Reading Support",
+      "description": "Book Haven highlights reading-friendly products and curated recommendations to encourage discovery and lifelong learning."
+    },
+    {
+      "title": "Local Connection",
+      "description": "The website includes space for event highlights, bookstore favorites, and recommendations that strengthen the bookstore's local identity."
+    }
+  ],
+  "events": [
+    {
+      "title": "Seasonal Staff Picks",
+      "description": "A rotating list of recommended books and magazines featured by the bookstore team."
+    },
+    {
+      "title": "Reader Recommendation Corner",
+      "description": "A section dedicated to sharing customer favorites and ideas for future reading lists."
+    }
+  ]
+}

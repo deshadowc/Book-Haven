@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Haven Bookstore | Staff Picks</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-wrap">
+      <div class="brand">
+        <img src="assets/Client3_Notebook.png" alt="Book Haven Bookstore logo">
+        <div class="brand-text">
+          <h1>Staff Picks</h1>
+          <p>Curated recommendations and community highlights.</p>
+        </div>
+      </div>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="staff-picks.html">Staff Picks</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <section>
+      <h2 class="section-title">Recommended by the Store Team</h2>
+      <p>This custom page highlights titles and items the bookstore team wants to feature for readers who are looking for ideas, gifts, or a starting point for browsing.</p>
+      <div id="staff-picks-grid" class="card-grid"></div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Reader Spotlights</h2>
+      <div id="spotlight-grid" class="card-grid three-up"></div>
+    </section>
+
+    <section>
+      <div class="card-grid two-up">
+        <div>
+          <h2 class="section-title">Community Involvement</h2>
+          <div id="community-involvement" class="card-grid"></div>
+        </div>
+        <div>
+          <h2 class="section-title">Events and Collaborations</h2>
+          <div id="community-events" class="card-grid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-wrap">
+      <form class="subscribe-form" aria-label="Newsletter Subscription Form">
+        <label class="sr-only" for="staff-subscribe-email">Subscribe to our newsletter</label>
+        <input type="email" id="staff-subscribe-email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="staff-picks.html">Staff Picks</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

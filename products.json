@@ -1,0 +1,101 @@
+[
+  {
+    "id": "book1",
+    "name": "Brie Mine 4Ever",
+    "category": "Book",
+    "description": "A playful fiction title for readers who enjoy lighter contemporary stories.",
+    "image": "assets/Client3_Book1.png",
+    "alt": "Book cover for Brie Mine 4Ever",
+    "featured": false,
+    "staffPick": false,
+    "priceLabel": "$14.99"
+  },
+  {
+    "id": "book2",
+    "name": "Glory Riders",
+    "category": "Book",
+    "description": "An action-focused title that adds energy and momentum to the collection.",
+    "image": "assets/Client3_Book2.png",
+    "alt": "Book cover for Glory Riders",
+    "featured": true,
+    "staffPick": true,
+    "priceLabel": "$18.99"
+  },
+  {
+    "id": "book3",
+    "name": "Sorcerer's Shadowed Chronicles",
+    "category": "Book",
+    "description": "A fantasy title for readers who enjoy immersive worlds and magic.",
+    "image": "assets/Client3_Book3.png",
+    "alt": "Book cover for Sorcerer's Shadowed Chronicles",
+    "featured": true,
+    "staffPick": true,
+    "priceLabel": "$19.99"
+  },
+  {
+    "id": "mag1",
+    "name": "Ball",
+    "category": "Magazine",
+    "description": "A magazine focused on pickleball and active hobbies.",
+    "image": "assets/Client3_Magazine1.png",
+    "alt": "Magazine cover about pickleball",
+    "featured": false,
+    "staffPick": false,
+    "priceLabel": "$7.99"
+  },
+  {
+    "id": "mag2",
+    "name": "Travel",
+    "category": "Magazine",
+    "description": "A magazine for readers interested in destinations and exploration.",
+    "image": "assets/Client3_Magazine2.png",
+    "alt": "Travel magazine cover",
+    "featured": true,
+    "staffPick": true,
+    "priceLabel": "$8.99"
+  },
+  {
+    "id": "mag3",
+    "name": "Eat.",
+    "category": "Magazine",
+    "description": "A magazine for food enthusiasts and lifestyle readers.",
+    "image": "assets/Client3_Magazine3.png",
+    "alt": "Food magazine cover",
+    "featured": false,
+    "staffPick": false,
+    "priceLabel": "$8.99"
+  },
+  {
+    "id": "tote1",
+    "name": "Reading Tote Bag",
+    "category": "Accessory",
+    "description": "A bookstore accessory for readers on the go.",
+    "image": "assets/Client3_ToteBag.png",
+    "alt": "Book-themed tote bag",
+    "featured": false,
+    "staffPick": false,
+    "priceLabel": "$16.99"
+  },
+  {
+    "id": "note1",
+    "name": "Book Haven Notebook",
+    "category": "Office Supply",
+    "description": "A branded notebook for journaling, study notes, and reading lists.",
+    "image": "assets/Client3_Notebook.png",
+    "alt": "Book Haven notebook",
+    "featured": true,
+    "staffPick": false,
+    "priceLabel": "$9.99"
+  },
+  {
+    "id": "sticker1",
+    "name": "Sticker Set",
+    "category": "Accessory",
+    "description": "A bookstore sticker pack that promotes reading and literary fun.",
+    "image": "assets/Client3_Stickers.png",
+    "alt": "Book Haven sticker set",
+    "featured": false,
+    "staffPick": false,
+    "priceLabel": "$5.99"
+  }
+]
